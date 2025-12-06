@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "title": "Portfolio Website",
+      "image": "about-image1.JPG",
+      "alt": "Profile preview",
+      "description": "A responsive web portfolio I built myself.",
+      "link": "https://hw5-site.pages.dev/"
+    },
+    {
+      "title": "Smart Door Watch",
+      "image": "smartwatch.JPG",
+      "alt": "Smart Door Watch preview",
+      "description": "A Raspberry Pi + Galaxy Watch project.",
+      "link": "https://github.com/juan1410/smart-door"
+    }
+  ]
+}
